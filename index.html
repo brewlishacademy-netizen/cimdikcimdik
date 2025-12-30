@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mini Punch Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- START SCREEN -->
+<div id="startScreen" class="overlay active">
+  <h1>Mini Punch Game</h1>
+  <button id="playBtn" class="btn big">PLAY</button>
+</div>
+
+<!-- GAME OVER -->
+<div id="gameOverScreen" class="overlay">
+  <h2>GAME OVER</h2>
+  <p>Score: <b id="finalScore">0</b></p>
+  <button id="againBtn" class="btn big">PLAY AGAIN</button>
+</div>
+
+<main class="wrap">
+  <h1 class="title">Yumruqla / Çimdiklə 👊🤏</h1>
+
+  <div id="stage" class="stage">
+    <img id="me" class="me" src="assets/img/me.jpg" draggable="false" />
+    <div id="fxLayer" class="fx-layer"></div>
+  </div>
+
+  <div class="panel">
+    <div class="stats">
+      <span>⏱ <b id="time">30</b>s</span>
+      <span>⭐ Score: <b id="score">0</b></span>
+    </div>
+  </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
